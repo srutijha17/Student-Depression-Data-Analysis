@@ -41,5 +41,3 @@ Sruti Jha
 -  College: JIS College of Engineering, Kalyani, West Bengal
 -  Graduation Year: 2026
 -  Skills: Advanced Excel, SQL Server, Power BI, Tableau, Python
-  #Dataset Source:
-    Kaggle

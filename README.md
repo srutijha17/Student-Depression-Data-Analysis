@@ -28,11 +28,11 @@ The project explores patterns and relationships between students academic perfor
 - Converting raw data into meaningful insights
 # Power BI Dashboard Preview
 
-## Dashboard - Page 1
+# Dashboard - Page 1
 
 ![Dashboard Page 1](03_SCREENSHOTS/DASHBOARD%20PG1.png)
 
-## Dashboard - Page 2
+# Dashboard - Page 2
 
 ![Dashboard Page 2](03_SCREENSHOTS/DASHBOARD%20PG2.png)
 # Author
